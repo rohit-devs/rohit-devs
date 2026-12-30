@@ -1,4 +1,4 @@
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=ROHIT%20MOHOTKAR&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineering%20Intern%20%7C%20Python%20%26%20FastAPI&descAlignY=56&descSize=15"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=ROHIT%20MOHOTKAR&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineering%20Intern%20%7C%20Python%20and%20FastAPI&descAlignY=56&descSize=15"/></p>
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2600&pause=900&color=1F6FEB&center=true&vCenter=true&width=560&lines=Backend+Development+%26+Test+Automation;Open+Source+Contributor+%40+Oppia;Building+AI-powered+products+with+FastAPI"/></p>
 
 <p align="center">
@@ -63,5 +63,6 @@ rohit = {
 
 <p align="center"><i>Open to Software Engineering internships for 2027. Best way to reach me: LinkedIn or email above.</i></p>
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=20,11,6&height=100&section=footer"/></p>
+
 
 
