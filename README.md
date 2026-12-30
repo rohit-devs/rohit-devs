@@ -22,7 +22,7 @@ rohit = {
 </p>
 
 ## Tech Stack
-<p align="center"><img src="https://skillicons.dev/icons?i=python,java,cpp,js,react,fastapi,spring,nodejs,postgres,mysql,mongodb,docker,aws,git,github&perline=8"/></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=python,js,react,fastapi,postgres,docker,git,github&perline=8"/></p>
 
 ## Open Source
 - Contributing to [Oppia](https://github.com/oppia/oppia): migrating acceptance tests from Puppeteer to Playwright
@@ -42,9 +42,6 @@ rohit = {
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=rohit-devs&show_icons=true&theme=tokyonight&hide_border=true"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohit-devs&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
-<p align="center"><img src="https://streak-stats.demolab.com?user=rohit-devs&theme=tokyonight&hide_border=true"/></p>
-
-## GitHub Trophies
-<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=rohit-devs&theme=tokyonight&no-frame=true&row=1&column=6"/></p>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer"/></p>
+
