@@ -1,43 +1,25 @@
-<h1 align="center">Hi, I'm Rohit 👋</h1>
-<p align="center">
-  Full-stack developer in the making, building AI-powered products.<br/>
-  IT undergrad @ FAMT (University of Mumbai) · Open to internships
-</p>
+# Hi, I'm Rohit Mohotkar
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+IT undergrad @ FAMT, University of Mumbai
+Python | FastAPI | AI/GenAI | Open Source
 
----
+[LinkedIn](https://www.linkedin.com/in/rohit-mohotkar-52465b3b7)
 
-### 🔭 What I'm up to
-- 🎙️ Building **VoiceHire**, an AI voice interview coach
-- 📈 Learning quant development, algorithmic trading and system design
-- 🎯 Looking for **Software Developer / Full-Stack internships**
+## Open Source
+- Contributing to [Oppia](https://github.com/oppia/oppia): migrating acceptance tests from Puppeteer to Playwright
+    - [PR #28660](https://github.com/oppia/oppia/pull/28660) Migrate logged-out-learner/view-a-collection to Playwright (approved, in CI)
+- Preparing for GSoC 2027: Python, backend, and AI/ML tooling organizations
 
-### 🛠️ Tech Stack
-![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-
----
-
-### 🚀 Projects
-
+## Projects
 | Project | What it does | Stack |
 |---|---|---|
-| **[VoiceHire](https://github.com/rohit-devs/VoiceHire)** | AI voice interview coach with speech-to-text, scoring and feedback | Next.js, TypeScript, FastAPI, PostgreSQL, Deepgram, Agora |
+| [VoiceHire](https://github.com/rohit-devs/VoiceHire) | AI voice interview platform with evaluation reports | Next.js, FastAPI, PostgreSQL, Docker |
+| [spend-sensei](https://github.com/rohit-devs/spend-sensei) | Autonomous marketing budget allocation agent | Python, AI agents |
+| [MindEase](https://github.com/rohit-devs/MindEase) | AI mental wellness platform, real-time sentiment analysis | FastAPI, Firebase |
+| [Skill-To-Income](https://github.com/rohit-devs/Skill-To-Income) | Micro-internship platform for Indian college students | JavaScript |
 
----
+## Tech Stack
+Python, Java, JavaScript, FastAPI, Spring Boot, Node.js, React, PostgreSQL, MySQL, MongoDB, Docker, Git
 
-### 📊 GitHub Stats
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rohit-devs&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohit-devs&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+## Currently
+Building AI products with LLMs, RAG, and agentic workflows. Contributing to open source.
