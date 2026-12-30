@@ -51,14 +51,7 @@ rohit = {
 <a href="https://github.com/rohit-devs/spend-sensei"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rohit-devs&repo=spend-sensei&theme=tokyonight&hide_border=true"/></a>
 <a href="https://github.com/rohit-devs/MindEase"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rohit-devs&repo=MindEase&theme=tokyonight&hide_border=true"/></a>
 </p>
-
-| Project | What it does | Stack |
-|---|---|---|
-| [VoiceHire](https://github.com/rohit-devs/VoiceHire) | AI voice interview platform with evaluation reports | Next.js, FastAPI, PostgreSQL, Docker |
-| [Skill-To-Income](https://github.com/rohit-devs/Skill-To-Income) | Micro-internship marketplace for Indian students | React, Express, MongoDB |
-| [spend-sensei](https://github.com/rohit-devs/spend-sensei) | Marketing budget allocation agent with constrained optimization | Python, AI agents |
-| [MindEase](https://github.com/rohit-devs/MindEase) | AI-assisted wellness app with sentiment analysis | FastAPI, Firebase |
-
+\n
 ---
 
 ## GitHub Analytics
@@ -69,5 +62,6 @@ rohit = {
 <p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=rohit-devs&theme=tokyo-night&hide_border=true&area=true"/></p>
 
 <p align="center"><i>Open to Software Engineering internships for 2027. Best way to reach me: LinkedIn or email above.</i></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,50:161B22,100:0D1117&height=100&section=footer"/></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=20,11,6&height=100&section=footer"/></p>
+
 
